@@ -1,0 +1,86 @@
+@import 'leaflet/dist/leaflet.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-text-primary font-sans antialiased;
+  }
+}
+
+@layer components {
+  /* Button Styles */
+  .btn {
+    @apply px-6 py-3 rounded-lg font-semibold transition-all duration-200 inline-flex items-center justify-center gap-2;
+  }
+
+  .btn-primary {
+    @apply btn bg-primary-500 text-white hover:bg-primary-600 active:bg-primary-700 shadow-soft hover:shadow-soft-md;
+  }
+
+  .btn-secondary {
+    @apply btn bg-background-dark text-text-primary hover:bg-gray-300 active:bg-gray-400;
+  }
+
+  .btn-danger {
+    @apply btn bg-risk-danger text-white hover:bg-red-600 active:bg-red-700 shadow-soft hover:shadow-soft-md;
+  }
+
+  .btn-outline {
+    @apply btn border-2 border-primary-500 text-primary-500 hover:bg-primary-50 active:bg-primary-100;
+  }
+
+  /* Card Styles */
+  .card {
+    @apply bg-background-card rounded-xl shadow-soft p-6;
+  }
+
+  .card-hover {
+    @apply card hover:shadow-soft-md transition-shadow duration-200;
+  }
+
+  /* Input Styles */
+  .input {
+    @apply w-full px-4 py-3 rounded-lg border-2 border-gray-200 focus:border-primary-500 focus:outline-none transition-colors bg-white text-text-primary placeholder:text-text-muted;
+  }
+
+  .input-error {
+    @apply border-risk-danger focus:border-risk-danger;
+  }
+
+  /* Badge/Pill Styles */
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-semibold;
+  }
+
+  .badge-safe {
+    @apply badge bg-green-100 text-green-800;
+  }
+
+  .badge-caution {
+    @apply badge bg-yellow-100 text-yellow-800;
+  }
+
+  .badge-danger {
+    @apply badge bg-red-100 text-red-800;
+  }
+
+  .badge-info {
+    @apply badge bg-blue-100 text-blue-800;
+  }
+
+  /* Risk Level Cards */
+  .risk-card-safe {
+    @apply bg-gradient-to-br from-green-50 to-green-100 border-2 border-green-200;
+  }
+
+  .risk-card-caution {
+    @apply bg-gradient-to-br from-yellow-50 to-yellow-100 border-2 border-yellow-200;
+  }
+
+  .risk-card-danger {
+    @apply bg-gradient-to-br from-red-50 to-red-100 border-2 border-red-200;
+  }
+}
